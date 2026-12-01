@@ -1,0 +1,21 @@
+<footer class="site-footer" role="contentinfo">
+  <div class="content-wrapper footer-inner">
+    <div class="footer-col"><p class="footer-title">{{ site.title }}</p>
+      <p class="footer-desc">{{ site.description }}</p></div>
+    <div class="footer-col"><p class="footer-heading">Πλοήγηση</p>
+      <ul class="footer-links">
+        <li><a href="{{ '/' | relative_url }}">Αρχική</a></li>
+        <li><a href="{{ '/archive/' | relative_url }}">Όλες οι αναρτήσεις</a></li>
+        <li><a href="{{ '/github-only/' | relative_url }}">Μόνο στο GitHub</a></li>
+      </ul></div>
+    <div class="footer-col"><p class="footer-heading">Παρακολούθησε</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/centaurus-dgcarnator/centaurus-signals" target="_blank" rel="noopener">GitHub repo</a></li>
+        <li><a href="https://x.com/centaurus_dg" target="_blank" rel="noopener">X / Twitter</a></li>
+        <li><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></li>
+      </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© {{ site.time | date: "%Y" }} {{ site.title }}. Με επιφύλαξη κάθε δικαιώματος.</p>
+  </div>
+</footer>
