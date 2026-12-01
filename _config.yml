@@ -1,0 +1,52 @@
+title:                Centaurus Signals
+description:          Αναλυτικές εξηγήσεις αναρτήσεων από X / Telegram / Discord,
+                      συν περισσότερο περιεχόμενο που υπάρχει μόνο εδώ.
+lang:                 el
+baseurl:              "/centaurus-signals"
+url:                  "https://centaurus-dgcarnator.github.io"
+
+theme:                minima
+markdown:             kramdown
+kramdown:
+  input:              GFM
+  auto_ids:           true
+  syntax_highlighter: rouge
+highlighter:          rouge
+
+permalink:            /posts/:year:month:day-:slug:output_ext
+
+paginate:             10
+paginate_path:        "/page:num/"
+
+plugins:
+  - jekyll-paginate
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-redirect-from
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "Centaurus"
+      lang: "el"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "page"
+      lang: "el"
+
+exclude:
+  - scripts/
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+
+goatcounter_code: "centaurus-signals"
+goatcounter_src:  "https://gc.zgo.at/count.v3.js"
