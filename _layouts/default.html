@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title | escape }} · {{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  {% seo %}
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="icon" type="image/png" href="{{ '/assets/img/icons/logo.png' | relative_url }}">
+
+  {% if site.goatcounter_code %}
+  <script data-goatcounter="{{ site.goatcounter_code }}"
+          data-goatcounter-settings='{"allow_local": false, "no_onload": false}'
+          async src="{{ site.goatcounter_src | default: 'https://gc.zgo.at/count.v3.js' }}"></script>
+  {% endif %}
+</head>
+<body>
+  {% include header.html %}
+  <main class="site-main" role="main">
+    <div class="content-wrapper">{{ content }}</div>
+  </main>
+  {% include footer.html %}
+  {% include back-to-top.html %}
+</body>
+</html>
