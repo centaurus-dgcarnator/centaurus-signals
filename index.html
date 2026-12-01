@@ -1,0 +1,39 @@
+---
+layout: default
+title: Αρχική
+body_class: home
+---
+{%- assign published = site.posts | where: "github_only", false -%}
+{%- assign only_git  = site.posts | where: "github_only", true  -%}
+{%- assign latest6   = published | sort: "date" | reverse | slice: 0, 6 -%}
+{%- assign git3      = only_git | sort: "date" | reverse | slice: 0, 3 -%}
+
+<section class="hero">
+  <h1 class="hero-title">Centaurus Signals</h1>
+  <p class="hero-sub">Αναλυτικές εξηγήσεις των αναρτήσεων σε X, Telegram και Discord…</p>
+  <div class="hero-cta">
+    <a class="btn btn-primary" href="{{ '/archive/' | relative_url }}">Όλες οι αναρτήσεις</a>
+    <a class="btn" href="{{ '/github-only/' | relative_url }}">Μόνο στο GitHub →</a>
+  </div>
+</section>
+
+{% if latest6.size > 0 %}
+  <section class="home-section">
+    <div class="section-heading"><h2>Τελευταία δημοσιευμένες</h2>
+      <a href="{{ '/archive/' | relative_url }}">Όλες →</a></div>
+    <div class="post-grid">
+      {% for post in latest6 %}{% include post-card.html post=post %}{% endfor %}
+    </div>
+  </section>
+{% endif %}
+
+{% if git3.size > 0 %}
+  <section class="home-section">
+    <div class="section-heading"><h2>Μόνο στο GitHub</h2>
+      <a href="{{ '/github-only/' | relative_url }}">Περισσότερα →</a></div>
+    <p class="muted">Αναρτήσεις που δεν έχουν δημοσιευτεί σε X / Telegram / Discord…</p>
+    <div class="post-grid">
+      {% for post in git3 %}{% include post-card.html post=post %}{% endfor %}
+    </div>
+  </section>
+{% endif %}
