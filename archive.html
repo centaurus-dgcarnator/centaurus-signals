@@ -1,0 +1,46 @@
+---
+layout: page
+title: Όλες οι αναρτήσεις
+permalink: /archive/
+---
+{%- assign all_posts = site.posts | sort: "date" | reverse -%}
+<div class="filter-bar" id="archive-filter">
+  <button class="filter-chip active" data-filter="all">Όλα</button>
+  <button class="filter-chip" data-filter="x">X</button>
+  <button class="filter-chip" data-filter="telegram">Telegram</button>
+  <button class="filter-chip" data-filter="discord">Discord</button>
+  <button class="filter-chip" data-filter="only">Μόνο GitHub</button>
+</div>
+<ul class="archive-list">
+{% for post in all_posts %}
+  {%- assign classes = "" -%}
+  {%- if post.github_only %}{%- assign classes = "filter-only" -%}
+  {%- else %}{%- for ch in post.published_on %}{%- assign classes = classes | append: " filter-" | append: ch | downcase -%}{%- endfor %}{%- endif %}
+  <li class="archive-item" data-filters="{{ classes | strip }}">
+    <span class="a-seq">#{{ post.seq | default: "—" }}</span>
+    <time class="a-date">{{ post.date | date: "%d/%m/%Y" }}</time>
+    <span class="a-title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></span>
+    <span class="a-channels">
+      {%- if post.github_only %}<span class="channel-badge channel-only">Μόνο GitHub</span>
+      {%- else %}{%- for ch in post.published_on %}<span class="channel-badge channel-{{ ch | downcase }}">{{ ch }}</span>{%- endfor %}{%- endif %}
+    </span>
+  </li>
+{% endfor %}
+</ul>
+<script>
+  (function () {
+    var chips = document.querySelectorAll('#archive-filter .filter-chip');
+    var items = document.querySelectorAll('.archive-item');
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        chips.forEach(function (c) { c.classList.remove('active'); });
+        chip.classList.add('active');
+        var f = chip.dataset.filter;
+        items.forEach(function (item) {
+          var show = (f === 'all') || (item.dataset.filters.indexOf('filter-' + f) !== -1);
+          item.style.display = show ? '' : 'none';
+        });
+      });
+    });
+  })();
+</script>
