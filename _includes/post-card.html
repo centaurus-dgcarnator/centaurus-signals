@@ -1,0 +1,23 @@
+{%- assign p = include.post -%}
+<article class="post-card{% if p.github_only %} card-github-only{% endif %}">
+  {%- if p.image %}
+    <a class="card-image-link" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">
+      <img src="{{ p.image | relative_url }}" alt="{{ p.image_alt | default: p.title }}" loading="lazy">
+    </a>
+  {%- endif %}
+  <div class="card-body">
+    <div class="card-top">
+      {%- if p.seq %}<span class="post-seq badge">#{{ p.seq }}</span>{%- endif %}
+      <time class="card-date" datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: "%d/%m/%Y" }}</time>
+    </div>
+    <h2 class="card-title"><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></h2>
+    {%- if p.excerpt %}<p class="card-excerpt">{{ p.excerpt | strip_html | truncatewords: 28 }}</p>
+    {%- elsif p.description %}<p class="card-excerpt">{{ p.description | strip_html | truncatewords: 28 }}</p>{%- endif %}
+    <div class="card-meta">
+      {%- if p.github_only %}<span class="channel-badge channel-only">Μόνο GitHub</span>
+      {%- else %}{%- for ch in p.published_on %}<span class="channel-badge channel-{{ ch | downcase }}">{{ ch }}</span>
+      {%- endfor %}{%- endif %}
+      <a class="read-more" href="{{ p.url | relative_url }}">Διάβασέ το →</a>
+    </div>
+  </div>
+</article>
