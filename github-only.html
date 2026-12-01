@@ -1,0 +1,15 @@
+---
+layout: page
+title: Μόνο στο GitHub
+subtitle: Αναρτήσεις που δεν έχουν δημοσιευτεί σε κανένα από X / Telegram / Discord.
+permalink: /github-only/
+---
+<div class="callout">Εδώ θα βρεις αναρτήσεις που δεν έχουν εμφανιστεί σε κανένα από τα X / Telegram / Discord.</div>
+{%- assign only_git = site.posts | where: "github_only", true | sort: "date" | reverse -%}
+{% if only_git.size == 0 %}
+  <p class="muted text-center">Δεν υπάρχουν ακόμη αναρτήσεις μόνο-σε-GitHub.</p>
+{% else %}
+  <div class="post-grid">
+    {% for post in only_git %}{% include post-card.html post=post %}{% endfor %}
+  </div>
+{% endif %}
