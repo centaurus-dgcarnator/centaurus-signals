@@ -588,3 +588,87 @@ ul {
 .back-to-top:hover {
   background: #d4a50c;
 }
+/* ==========================================================================
+   PATCH CSS — Πρόσθεσε αυτό το ΜΕΡΟΣ στο ΤΕΛΟΣ του assets/css/style.css.
+   Περιέχει στυλ για: βίντεο σε posts, play overlay σε cards,
+   labels στα channels, tags, και βελτιώσεις readability.
+   ========================================================================== */
+
+/* ---- Βίντεο σε μεμονωμένο post ---- */
+.post-figure.post-video {
+  margin: 1rem 0 1.6rem;
+}
+.post-figure.post-video video {
+  display: block;
+  width: 100%;
+  max-height: 70vh;
+  border-radius: var(--radius);
+  border: 1px solid var(--c-border);
+  background: #000;
+}
+.post-figure.post-video figcaption {
+  text-align: center;
+  color: var(--c-text-dim);
+  font-size: .85rem;
+  margin-top: .5rem;
+}
+
+/* ---- Play overlay πάνωρο σε card με βίντεο ---- */
+.card-image-link {
+  position: relative;
+}
+.card-play-overlay {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 48px; height: 48px;
+  background: rgba(0, 0, 0, .65);
+  color: #fff;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px;
+  pointer-events: none;
+  border: 2px solid rgba(255, 255, 255, .85);
+}
+
+/* ---- Labels στα channels ---- */
+.channel-label {
+  font-size: .82rem;
+  color: var(--c-text-dim);
+  margin-right: .2rem;
+}
+
+/* ---- Tags σε μεμονωμένο post ---- */
+.post-tags {
+  margin-bottom: 1rem;
+  display: flex; flex-wrap: wrap; gap: .4rem;
+}
+.post-tags .tag {
+  font-size: .8rem; color: var(--c-accent-2);
+  background: rgba(68, 147, 248, .1);
+  padding: .15rem .55rem; border-radius: 6px;
+  border: 1px solid rgba(68, 147, 248, .25);
+}
+
+/* ---- Reading time ---- */
+.reading-time { color: var(--c-text-dim); }
+
+/* ---- Εμβάθυνση readability (προαιρετικό) ---- */
+.post-content { font-size: 1.02rem; }
+.post-content h2 { margin-top: 2rem; }
+.post-content ul, .post-content ol { padding-left: 1.4rem; margin: .6rem 0 1rem; }
+.post-content li { margin: .35rem 0; }
+.post-content blockquote {
+  border-left: 3px solid var(--c-accent);
+  background: rgba(240, 185, 11, .06);
+  padding: .6rem 1rem;
+  color: var(--c-text-dim);
+  border-radius: 0 6px 6px 0;
+  margin: 1rem 0;
+}
+.post-content blockquote p { margin: 0; }
+
+/* ---- Print ---- */
+@media print {
+  .post-video video, .back-to-top, .post-nav, .read-more { display: none; }
+}
