@@ -1,36 +1,12 @@
----
-layout: default
----
-<article class="post single-post" itemscope itemtype="https://schema.org/BlogPosting">
-  <header class="post-header">
-    {%- if page.seq -%}<span class="post-seq badge">#{{ page.seq }}</span>{%- endif -%}
-    <h1 class="post-title" itemprop="name headline">{{ page.title | escape }}</h1>
-    <p class="post-meta"><time datetime="{{ page.date | date_to_xmlschema }}">
-      {{ page.date | date: "%d/%m/%Y" }}</time>
-      {%- if page.author %} · <span>{{ page.author }}</span>{%- endif %}</p>
-    {%- if page.published_on or page.github_only %}
-      <div class="post-channels">
-        {%- if page.github_only %}<span class="channel-badge channel-only">Μόνο GitHub</span>
-        {%- else %}{%- for ch in page.published_on %}
-          <span class="channel-badge channel-{{ ch | downcase }}">{{ ch }}</span>
-        {%- endfor %}{%- endif %}
-      </div>
-    {%- endif %}
-    {%- if page.tag_url %}
-      <p class="post-tag-url">Σύνδεσμος στα μέσα: <a href="{{ page.tag_url }}">{{ page.tag_url }}</a></p>
-    {%- endif %}
-  </header>
-  {%- if page.image %}
-    <figure class="post-figure">
-      <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title }}" loading="lazy">
-      {%- if page.image_caption %}<figcaption>{{ page.image_caption }}</figcaption>{%- endif %}
-    </figure>
-  {%- endif %}
-  <div class="post-content e-content" itemprop="articleBody">{{ content }}</div>
-  <footer class="post-footer">
-    <nav class="post-nav">
-      {%- if page.previous.url %}<a class="prev" href="{{ page.previous.url | relative_url }}">← {{ page.previous.title | truncate: 60 }}</a>{%- endif %}
-      {%- if page.next.url %}<a class="next" href="{{ page.next.url | relative_url }}">{{ page.next.title | truncate: 60 }} →</a>{%- endif %}
-    </nav>
-  </footer>
-</article>
+{%- comment -%} Στοιχείο: post-card Χρήση: {% include post-card.html post=post %} Εμφανίζει μια κάρτα-σύνολο μιας ανάρτησης. Αν το post έχει βίντεο: χρησιμοποιεί το poster (ή την εικόνα) ως thumbnail, και προσθέτει ένα μικρό "▶" badge πάνω στην εικόνα. {%- endcomment -%} {%- assign p = include.post -%} {%- assign has_media = false -%} {%- assign thumb = nil -%} {%- if p.video and p.video_poster -%} {%- assign has_media = true -%} {%- assign thumb = p.video_poster -%} {%- elsif p.video and p.image -%} {%- assign has_media = true -%} {%- assign thumb = p.image -%} {%- elsif p.image -%} {%- assign has_media = true -%} {%- assign thumb = p.image -%} {%- endif -%}
+{%- if has_media %} {{ p.image_alt | default: p.title }} {%- if p.video %}▶{%- endif %} {%- endif %}
+{%- if p.seq %}#{{ p.seq }}{%- endif %} {{ p.date | date: "%d/%m/%Y" }}
+{{ p.title | escape }}
+{%- if p.excerpt %}
+
+{{ p.excerpt | strip_html | truncatewords: 28 }}
+{%- elsif p.description %}
+
+{{ p.description | strip_html | truncatewords: 28 }}
+{%- endif %}
+{%- if p.github_only %}Μόνο GitHub {%- else %}{%- for ch in p.published_on %}{{ ch }}{%- endfor %}{%- endif %} Διάβασέ το →
