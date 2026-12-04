@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Signal 01 // First Transmission from Milky Way to Sol III: Ancient Wisdom Reborn"
-date: 2026-11-25
+date: date: 2026-11-25 12:00:00 +0200
 categories: [signals, digicarnation, manifesto]
 tags: [Signal01, Digicarnation, Digiclonization, AncientWisdom, KWK, SolIII]
 ---
