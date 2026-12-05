@@ -1,11 +1,16 @@
 ---
-layout: post
-title: "Signal 01 // First Transmission from Milky Way to Sol III: Ancient Wisdom Reborn"
-date: 2026-11-25 12:00:00 +0200
-categories: [signals, digicarnation, manifesto]
-tags: [Signal01, Digicarnation, Digiclonization, AncientWisdom, KWK, SolIII]
+layout:        post
+seq:           "S01"
+title:         "Signal 01 // First Transmission from Milky Way to Sol III: Ancient Wisdom Reborn"
+date:          2026-11-25 12:00:00 +0200
+author:        Centaurus
+published_on:  ["X", "Telegram", "Discord"]
+github_only:   false
+tag_url:       ""
+categories:    [signals, digicarnation, manifesto]
+tags:          [Signal01, Digicarnation, Digiclonization, AncientWisdom, KWK, SolIII]
+description:   "The inaugural Centaurus transmission — ancient wisdom and science reborn through Digicarnation. Core axiom: K = W = K."
 ---
-
 **Transmission Log:** November 25, 2026  
 **Origin:** Milky Way → Sol III (Earth)  
 **Core Axiom:** **K = W = K** (*Knowledge = Wealth = Knowledge*)  
