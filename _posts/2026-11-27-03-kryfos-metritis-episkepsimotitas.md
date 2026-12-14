@@ -1,28 +1,28 @@
 ---
 seq:           "03"
-title:         "Κρυφός μετρητής επισκεψιμότητας — GoatCounter"
+title:         "Hidden traffic counter — GoatCounter"
 date:          2026-11-27
 author:        Centaurus
 reading_time:  5
 image:         /assets/img/posts/03.png
-image_alt:     Σχήμα κρυφού μετρητή
-image_caption: GoatCounter — privacy-friendly, χωρίς cookies, χωρίς badge.
+image_alt:     Hidden counter diagram
+image_caption: GoatCounter — privacy-friendly, no cookies, no badge.
 published_on:  ["X", "Telegram", "Discord"]
 github_only:   false
 tag_url:       ""
 tags:          [analytics, privacy, goatcounter, centaurus]
-description:   Πώς στήθηκε ο κρυφός μετρητής επισκεψιμότητας στο site.
+description:   How the hidden traffic counter was set up on the site.
 ---
 
-# Κρυφός μετρητής επισκεψιμότητας — GoatCounter
+# Hidden traffic counter — GoatCounter
 
-Αυτή η ανάρτηση εξηγεί πώς στήθηκε ο κρυφός μετρητής επισκεψιμότητας. Θέλω να βλέπω **πόσοι** έρχονται στο site, από πού, και τι διαβάζουν — αλλά χωρίς να φαίνεται τίποτα στον επισκέπτη και χωρίς να στέλνω τα δεδομένα του σε Google, Meta ή άλλη πλατφόρμα με διαφημίσεις.
+This post explains how the hidden traffic counter was set up. I want to see **how many** people come to the site, from where, and what they read — but without showing anything to the visitor and without sending their data to Google, Meta or any other ad-driven platform.
 
-## Απαιτήσεις
-1. Ο επισκέπτης **δεν** βλέπει badge, λογότυπο, cookie banner, ή «.analytics».
-2. Τα στατιστικά τα βλέπω **μόνο εγώ**, μέσω login.
-3. **Privacy-friendly**: χωρίς cookies, χωρίς fingerprinting.
-4. Δωρεάν, ανοιχτού κώδικα, χωρίς να τρέχω δικό μου server.
+## Requirements
+1. The visitor **does not** see a badge, logo, cookie banner, or ".analytics".
+2. The stats are visible **only to me**, via login.
+3. **Privacy-friendly**: no cookies, no fingerprinting.
+4. Free, open source, without running my own server.
 
-## Γιατί GoatCounter
-Το GoatCounter είναι ένας ανοιχτού κώδικα μετρητής που δεν χρησιμοποιεί cookies, δεν εμφανίζεται πουθενά στον επισκέπτη, και έχει δωρεάν hosted tier. Περισσότερα στο goatcounter.com.
+## Why GoatCounter
+GoatCounter is an open-source counter that doesn't use cookies, doesn't appear anywhere on the visitor's side, and has a free hosted tier. More at goatcounter.com.
