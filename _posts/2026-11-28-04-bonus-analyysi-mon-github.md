@@ -1,26 +1,26 @@
 ---
 seq:           "04"
-title:         "Bonus ανάλυση — οι 3 «επίπεδες» του αστερισμού Centaurus"
+title:         "Bonus analysis — the 3 layers of the Centaurus constellation"
 date:          2026-11-28
 author:        Centaurus
 reading_time:  6
 image:         /assets/img/posts/04.png
-image_alt:     Αστερισμός Centaurus
-image_caption: Πλασματική απεικόνιση — αντικατάστησέ την.
+image_alt:     Centaurus constellation
+image_caption: Placeholder image — replace it.
 published_on:  []
 github_only:   true
 tag_url:       ""
 tags:          [bonus, astronomy, centaurus, exclusive]
-description:   Ένα bonus κείμενο που δεν θα βρεις στα μέσα.
+description:   A bonus text you won't find on the social channels.
 ---
 
-# Bonus ανάλυση — οι 3 «επίπεδες» του αστερισμού Centaurus
+# Bonus analysis — the 3 layers of the Centaurus constellation
 
-Αυτό το κείμενο είναι **αποκλειστικό περιεχόμενο** αυτού του site. Δεν βγήκε σε κανένα από τα X / Telegram / Discord.
+This text is **exclusive content** on this site. It did not go out on any of X / Telegram / Discord.
 
-## Οι τρεις «επίπεδες»
-1. **Επιφανειακή εικόνα**: αυτό που βλέπει το μάτι από τη Γη.
-2. **Πραγματική απόσταση**: οι αστέρες απέχουν εκατοντάδες φωτεινά έτη.
-3. **Διάσταση χρόνου**: το φως που βλέπουμε ξεκίνησε πριν αιώνες.
+## The three layers
+1. **Surface view**: what the eye sees from Earth.
+2. **True distance**: the stars are hundreds of light-years apart.
+3. **Time dimension**: the light we see started its journey centuries ago.
 
-Αυτό το περιεχόμενο εμφανίζεται μόνο στη σελίδα "Μόνο στο GitHub" — ένα επιπλέον κίνητρο για όσους θέλουν βαθύτερη ανάλυση.
+This content appears only on the "GitHub only" page — an extra incentive for those who want a deeper analysis.
