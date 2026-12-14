@@ -1,4 +1,4 @@
-{%- comment -%} Στοιχείο: post-card Χρήση: {% include post-card.html post=post %} Εμφανίζει μια κάρτα-σύνολο μιας ανάρτησης. Αν το post έχει βίντεο: χρησιμοποιεί το poster (ή την εικόνα) ως thumbnail, και προσθέτει ένα μικρό "▶" badge πάνω στην εικόνα. {%- endcomment -%} {%- assign p = include.post -%} {%- assign has_media = false -%} {%- assign thumb = nil -%} {%- if p.video and p.video_poster -%} {%- assign has_media = true -%} {%- assign thumb = p.video_poster -%} {%- elsif p.video and p.image -%} {%- assign has_media = true -%} {%- assign thumb = p.image -%} {%- elsif p.image -%} {%- assign has_media = true -%} {%- assign thumb = p.image -%} {%- endif -%}
+{%- comment -%}lement: post-card Usage: {% include post-card.html post=post %} Renders a summary card for a post. If the post has a video: it uses the poster (or the image) as the thumbnail, and adds a small "▶" badge over the image.  {%- endcomment -%} {%- assign p = include.post -%} {%- assign has_media = false -%} {%- assign thumb = nil -%} {%- if p.video and p.video_poster -%} {%- assign has_media = true -%} {%- assign thumb = p.video_poster -%} {%- elsif p.video and p.image -%} {%- assign has_media = true -%} {%- assign thumb = p.image -%} {%- elsif p.image -%} {%- assign has_media = true -%} {%- assign thumb = p.image -%} {%- endif -%}
 {%- if has_media %} {{ p.image_alt | default: p.title }} {%- if p.video %}▶{%- endif %} {%- endif %}
 {%- if p.seq %}#{{ p.seq }}{%- endif %} {{ p.date | date: "%d/%m/%Y" }}
 {{ p.title | escape }}
@@ -9,4 +9,4 @@
 
 {{ p.description | strip_html | truncatewords: 28 }}
 {%- endif %}
-{%- if p.github_only %}Μόνο GitHub {%- else %}{%- for ch in p.published_on %}{{ ch }}{%- endfor %}{%- endif %} Διάβασέ το →
+{%- if p.github_only %}GitHub only {%- else %}{%- for ch in p.published_on %}{{ ch }}{%- endfor %}{%- endif %} Read →
