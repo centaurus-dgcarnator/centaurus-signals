@@ -1,28 +1,28 @@
 ---
 layout: page
-title: Σχετικά
-subtitle: Τι είναι το Centaurus Signals και πώς λειτουργεί.
+title: About
+subtitle: What Centaurus Signals is and how it works.
 permalink: /about/
 body_class: about
 ---
 
-Το **Centaurus Signals** είναι ο κεντρικός σταθμός των αναρτήσεων που ανεβάζω σε X (Twitter), Telegram και Discord. Κάθε ανάρτηση σε αυτά τα μέσα συνοδεύεται από μια φωτογραφία και λίγα λόγια· εδώ βρίσκεται η **πλήρης ανάλυση**: τα συμφραζόμενα, οι πηγές, οι αριθμοί, ο τρόπος που έφτασα στο συμπέρασμα.
+**Centaurus Signals** is the central hub for the posts I publish on X (Twitter), Telegram and Discord. Every post on those channels comes with a photo and a few words; here you'll find the **full analysis**: the context, the sources, the numbers, and the reasoning that led to the conclusion.
 
-Όταν γράφω σε X / Telegram / Discord, προσθέτω ένα link με την ετικέτα `#centaurus-signals` που οδηγεί κατευθείαν στη σελίδα της ανάρτησης εδώ. Έτσι ο αναγνώστης μπορεί να δει όλο το υπόβαθρο σε ένα κλικ, αντί να ψάχνει σε νήματα και μηνύματα.
+When I post on X / Telegram / Discord, I add a link tagged `#centaurus-signals` that points straight to the post's page here. That way the reader can see all the background in one click, instead of digging through threads and messages.
 
-## Τι θα βρεις εδώ
-- **Αναλύσεις αναρτήσεων** — κάθε post των 3 μέσα σε πλήρη μορφή, με εικόνα και εξηγήσεις.
-- **Περιεχόμενο "μόνο στο GitHub"** — αναρτήσεις που δεν μπήκαν πουθενά αλλού, διαθέσιμες αποκλειστικά σε αυτό το site.
-- **Αρχειοθέτηση** — όλες οι αναρτήσεις σε μια σελίδα, με φίλτρο ανά κανάλι.
+## What you'll find here
+- **Post analyses** — each post from the 3 channels in full form, with image and explanations.
+- **"GitHub only" content** — posts that didn't go anywhere else, available exclusively on this site.
+- **Archive** — all posts on a single page, with a per-channel filter.
 
-## Πώς λειτουργεί
-1. Δημιουργώ το αρχείο της ανάρτησης τοπικά (με αύξοντα αριθμό 01, 02, 03, …).
-2. Το κάνω `push` στο GitHub — το GitHub Pages το χτίζει αυτόματα.
-3. Ανεβάζω την εικόνα + λίγα λόγια στα X / Telegram / Discord με το link της ανάρτησης.
-4. Ο επισκέπτης κάνει κλικ στο link και διαβάζει την πλήρη ανάλυση εδώ.
+## How it works
+1. I create the post file locally (with an incrementing number 01, 02, 03, …).
+2. I `push` it to GitHub — GitHub Pages builds it automatically.
+3. I upload the image + a few words to X / Telegram / Discord with the post's link.
+4. The visitor clicks the link and reads the full analysis here.
 
-## Μετρητής επισκεψιμότητας
-Το site χρησιμοποιεί έναν κρυφό μετρητή επισκεψιμότητας. Δεν εμφανίζεται πουθενά στον επισκέπτη — ούτε badge, ούτε λογότυπο, ούτε cookie banner. Μόνο εγώ βλέπω τα στατιστικά, μέσω προσωπικού login. Λεπτομέρειες στο αρχείο `README.md` του repo.
+## Traffic counter
+The site uses a hidden traffic counter. It is never shown to the visitor — no badge, no logo, no cookie banner. Only I can see the stats, via a personal login. Details in the repo's `README.md`.
 
-## Πηγές & επικοινωνία
-Το πλήρες αποθετήριο είναι ανοιχτό: [github.com/centaurus-dgcarnator/centaurus-signals](https://github.com/centaurus-dgcarnator/centaurus-signals).
+## Sources & contact
+The full repository is open: [github.com/centaurus-dgcarnator/centaurus-signals](https://github.com/centaurus-dgcarnator/centaurus-signals).

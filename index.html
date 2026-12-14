@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Αρχική
+title: Home
 body_class: home
 ---
 {%- assign published = site.posts | where: "github_only", false -%}
@@ -10,17 +10,17 @@ body_class: home
 
 <section class="hero">
   <h1 class="hero-title">Centaurus Signals</h1>
-  <p class="hero-sub">Αναλυτικές εξηγήσεις των αναρτήσεων σε X, Telegram και Discord…</p>
+  <p class="hero-sub">In-depth explanations of the posts on X, Telegram and Discord…</p>
   <div class="hero-cta">
-    <a class="btn btn-primary" href="{{ '/archive/' | relative_url }}">Όλες οι αναρτήσεις</a>
-    <a class="btn" href="{{ '/github-only/' | relative_url }}">Μόνο στο GitHub →</a>
+    <a class="btn btn-primary" href="{{ '/archive/' | relative_url }}">All posts</a>
+    <a class="btn" href="{{ '/github-only/' | relative_url }}">GitHub only →</a>
   </div>
 </section>
 
 {% if latest6.size > 0 %}
   <section class="home-section">
-    <div class="section-heading"><h2>Τελευταία δημοσιευμένες</h2>
-      <a href="{{ '/archive/' | relative_url }}">Όλες →</a></div>
+    <div class="section-heading"><h2>Recently published</h2>
+      <a href="{{ '/archive/' | relative_url }}">All →</a></div>
     <div class="post-grid">
       {% for post in latest6 %}{% include post-card.html post=post %}{% endfor %}
     </div>
@@ -29,9 +29,9 @@ body_class: home
 
 {% if git3.size > 0 %}
   <section class="home-section">
-    <div class="section-heading"><h2>Μόνο στο GitHub</h2>
-      <a href="{{ '/github-only/' | relative_url }}">Περισσότερα →</a></div>
-    <p class="muted">Αναρτήσεις που δεν έχουν δημοσιευτεί σε X / Telegram / Discord…</p>
+    <div class="section-heading"><h2>GitHub only</h2>
+      <a href="{{ '/github-only/' | relative_url }}">More →</a></div>
+    <p class="muted">Posts that have not been published on X / Telegram / Discord…</p>
     <div class="post-grid">
       {% for post in git3 %}{% include post-card.html post=post %}{% endfor %}
     </div>

@@ -1,7 +1,7 @@
 title:                Centaurus Signals
-description:          Αναλυτικές εξηγήσεις αναρτήσεων από X / Telegram / Discord,
-                      συν περισσότερο περιεχόμενο που υπάρχει μόνο εδώ.
-lang:                 el
+description:          In-depth explanations of posts from X / Telegram / Discord,
+                      plus extra content available only here.
+lang:                 en
 baseurl:              "/centaurus-signals"
 url:                  "https://centaurus-dgcarnator.github.io"
 
@@ -32,13 +32,13 @@ defaults:
     values:
       layout: "post"
       author: "Centaurus"
-      lang: "el"
+      lang: "en"
   - scope:
       path: ""
       type: "pages"
     values:
       layout: "page"
-      lang: "el"
+      lang: "en"
 
 exclude:
   - scripts/
