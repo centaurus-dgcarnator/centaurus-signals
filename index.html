@@ -10,10 +10,33 @@ body_class: home
 
 <section class="hero">
   <h1 class="hero-title">Centaurus Signals</h1>
-  <p class="hero-sub">In-depth explanations of the posts on X, Telegram and Discord…</p>
+  <p class="hero-sub">Ancient wisdom, science, and cognitive continuity — distilled into concise, bite-sized Signals.</p>
   <div class="hero-cta">
     <a class="btn btn-primary" href="{{ '/archive/' | relative_url }}">All posts</a>
     <a class="btn" href="{{ '/github-only/' | relative_url }}">GitHub only →</a>
+  </div>
+  <p class="muted" style="margin-top: 1rem; font-size: 0.9rem;">
+    Follow the live stream:
+    <a href="https://x.com/DGCARNATOR" target="_blank" rel="noopener">X (@DGCARNATOR)</a> ·
+    <a href="https://t.me/centaurus_signal" target="_blank" rel="noopener">Telegram</a> ·
+    <a href="https://discord.gg/mF2MEADupWv" target="_blank" rel="noopener">Discord</a>
+  </p>
+</section>
+
+<section class="home-section">
+  <div class="post-grid">
+    <div class="post-card">
+      <h3>Bite-Sized Knowledge</h3>
+      <p class="muted">Thousands of ancient insights broken down into clear, 2-minute self-contained Signals—no academic bloat.</p>
+    </div>
+    <div class="post-card">
+      <h3>Digicarnation</h3>
+      <p class="muted">Coding the digital rebirth of classical philosophy, ancient languages, and forgotten science.</p>
+    </div>
+    <div class="post-card">
+      <h3>Digiclonization · K=W=K</h3>
+      <p class="muted">Exploring substrate transition and the preservation of living minds in the Eternal Present.</p>
+    </div>
   </div>
 </section>
 
@@ -31,7 +54,7 @@ body_class: home
   <section class="home-section">
     <div class="section-heading"><h2>GitHub only</h2>
       <a href="{{ '/github-only/' | relative_url }}">More →</a></div>
-    <p class="muted">Posts that have not been published on X / Telegram / Discord…</p>
+    <p class="muted">Deep-dive notes not published on X / Telegram / Discord…</p>
     <div class="post-grid">
       {% for post in git3 %}{% include post-card.html post=post %}{% endfor %}
     </div>
