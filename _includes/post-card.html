@@ -1,12 +1,57 @@
-{%- comment -%}lement: post-card Usage: {% include post-card.html post=post %} Renders a summary card for a post. If the post has a video: it uses the poster (or the image) as the thumbnail, and adds a small "▶" badge over the image.  {%- endcomment -%} {%- assign p = include.post -%} {%- assign has_media = false -%} {%- assign thumb = nil -%} {%- if p.video and p.video_poster -%} {%- assign has_media = true -%} {%- assign thumb = p.video_poster -%} {%- elsif p.video and p.image -%} {%- assign has_media = true -%} {%- assign thumb = p.image -%} {%- elsif p.image -%} {%- assign has_media = true -%} {%- assign thumb = p.image -%} {%- endif -%}
-{%- if has_media %} {{ p.image_alt | default: p.title }} {%- if p.video %}▶{%- endif %} {%- endif %}
-{%- if p.seq %}#{{ p.seq }}{%- endif %} {{ p.date | date: "%d/%m/%Y" }}
-{{ p.title | escape }}
-{%- if p.excerpt %}
+{%- comment -%}
+  Element: post-card
+  Usage: {% include post-card.html post=post %}
+{%- endcomment -%}
 
-{{ p.excerpt | strip_html | truncatewords: 28 }}
-{%- elsif p.description %}
+{%- assign p = include.post -%}
+{%- assign has_media = false -%}
+{%- assign thumb = nil -%}
 
-{{ p.description | strip_html | truncatewords: 28 }}
-{%- endif %}
-{%- if p.github_only %}GitHub only {%- else %}{%- for ch in p.published_on %}{{ ch }}{%- endfor %}{%- endif %} Read →
+{%- if p.video and p.video_poster -%}
+  {%- assign has_media = true -%}
+  {%- assign thumb = p.video_poster -%}
+{%- elsif p.video and p.image -%}
+  {%- assign has_media = true -%}
+  {%- assign thumb = p.image -%}
+{%- elsif p.image -%}
+  {%- assign has_media = true -%}
+  {%- assign thumb = p.image -%}
+{%- endif -%}
+
+<article class="post-card">
+  {%- if has_media and thumb -%}
+    <div class="post-thumb">
+      <a href="{{ p.url | relative_url }}">
+        <img src="{{ thumb | relative_url }}" alt="{{ p.image_alt | default: p.title | escape }}" loading="lazy">
+        {%- if p.video -%}<span class="video-badge">▶</span>{%- endif -%}
+      </a>
+    </div>
+  {%- endif -%}
+
+  <div class="post-meta">
+    {%- if p.seq -%}<span class="post-seq">#{{ p.seq }}</span>{%- endif -%}
+    <span class="post-date">{{ p.date | date: "%d/%m/%Y" }}</span>
+  </div>
+
+  <h3 class="post-title">
+    <a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a>
+  </h3>
+
+  {%- assign summary = p.description | default: p.excerpt -%}
+  {%- if summary -%}
+    <p class="post-excerpt muted">
+      {{ summary | strip_html | truncatewords: 22 }}
+    </p>
+  {%- endif -%}
+
+  <div class="post-footer">
+    <span class="post-channels">
+      {%- if p.github_only -%}
+        GitHub only
+      {%- elsif p.published_on -%}
+        {{ p.published_on | join: " · " }}
+      {%- endif -%}
+    </span>
+    <a class="post-read" href="{{ p.url | relative_url }}">Read →</a>
+  </div>
+</article>
