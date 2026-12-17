@@ -4,12 +4,12 @@ title: "Youthcarnation: Beyond the Enter Key and Into the Dimensions of Being"
 date: 2026-12-15
 seq: "05"
 github_only: true
-image: "QJUOBaRM-n4op1se.jpg"
+image: "/assets/youthcarnation.png"
 image_alt: "Diverse young innovators and thinkers exploring ancient science and modern technology together under a twilight sky"
 description: "The awakening of youth through knowledge and wisdom. Don't just follow the future. Create it with wisdom."
 ---
 
-![Youthcarnation — Creating the Future with Wisdom]({{ 'QJUOBaRM-n4op1se.jpg' | relative_url }})
+![Youthcarnation — Creating the Future with Wisdom]({{ '/assets/youthcarnation.png' | relative_url }})
 
 ### YOUTHCARNATION
 **The awakening of youth through knowledge and wisdom.**
