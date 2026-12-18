@@ -1,39 +1,40 @@
-title:                Centaurus Signals
-description:          In-depth explanations of posts from X / Telegram / Discord,
-                      plus extra content available only here.
-lang:                 en
-baseurl:              "/centaurus-signals"
-url:                  "https://centaurus-dgcarnator.github.io"
+title: Centaurus Signals
+description: >-
+  In-depth explanations of posts from X / Telegram / Discord,
+  plus extra content available only here.
+lang: en
+baseurl: "/centaurus-signals"
+url: "https://centaurus-dgcarnator.github.io"
 
-theme:                minima
-markdown:             kramdown
+theme: minima
+markdown: kramdown
 kramdown:
-  input:              GFM
-  auto_ids:           true
+  input: GFM
+  auto_ids: true
   syntax_highlighter: rouge
-highlighter:          rouge
+highlighter: rouge
 
-permalink:            /posts/:year:month:day-:slug:output_ext
+permalink: /posts/:year:month:day-:slug:output_ext
 
-paginate:             10
-paginate_path:        "/page:num/"
+paginate: 10
+paginate_path: "/page:num/"
 
 plugins:
-- jekyll-paginate
-- jekyll-seo-tag
-- jekyll-sitemap
-- jekyll-feed
-- jekyll-redirect-from
+  - jekyll-paginate
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-redirect-from
 
 defaults:
-- scope:
+  - scope:
       path: ""
       type: "posts"
     values:
       layout: "post"
       author: "Centaurus"
       lang: "en"
-- scope:
+  - scope:
       path: ""
       type: "pages"
     values:
@@ -41,12 +42,12 @@ defaults:
       lang: "en"
 
 exclude:
-- scripts/
-- README.md
-- Gemfile
-- Gemfile.lock
-- node_modules
-- vendor
+  - scripts/
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
 
 goatcounter_code: "https://centaurus-signals.goatcounter.com/count"
-goatcounter_src:  "https://gc.zgo.at/count.js"
+goatcounter_src: "https://gc.zgo.at/count.js"
