@@ -19,21 +19,21 @@ paginate:             10
 paginate_path:        "/page:num/"
 
 plugins:
-  - jekyll-paginate
-  - jekyll-seo-tag
-  - jekyll-sitemap
-  - jekyll-feed
-  - jekyll-redirect-from
+- jekyll-paginate
+- jekyll-seo-tag
+- jekyll-sitemap
+- jekyll-feed
+- jekyll-redirect-from
 
 defaults:
-  - scope:
+- scope:
       path: ""
       type: "posts"
     values:
       layout: "post"
       author: "Centaurus"
       lang: "en"
-  - scope:
+- scope:
       path: ""
       type: "pages"
     values:
@@ -41,12 +41,12 @@ defaults:
       lang: "en"
 
 exclude:
-  - scripts/
-  - README.md
-  - Gemfile
-  - Gemfile.lock
-  - node_modules
-  - vendor
+- scripts/
+- README.md
+- Gemfile
+- Gemfile.lock
+- node_modules
+- vendor
 
-goatcounter_code: "centaurus-signals"
-goatcounter_src:  "https://gc.zgo.at/count.v3.js"
+goatcounter_code: "https://centaurus-signals.goatcounter.com/count"
+goatcounter_src:  "https://gc.zgo.at/count.js"
